@@ -1,4 +1,4 @@
-Hello everyone, welcome to my board
+#Hello everyone, welcome to my board
 
-SUMMARY
+##Summary
 [Privacy Policy](https://github.com/Tchiz/LaTchi_s_app/wiki/Privacy-Policy)
