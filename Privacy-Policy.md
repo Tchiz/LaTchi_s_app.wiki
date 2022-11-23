@@ -1,0 +1,1 @@
+For the moment, there's nothing to tell ya 'cause i don't use sensitive users & devices data
